@@ -1,6 +1,6 @@
 # Johannes 的书 · Books by Johannes Liu
 
-[中文](#中文) | [English](#english)
+[English](#english)
 
 ## 中文
 
