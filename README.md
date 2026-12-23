@@ -31,7 +31,7 @@ The first editions were published between 2021 and 2023. The second editions, wr
 You are welcome to read them and to send comments.
 
 <center class="half">
-<img src="image/Learning Advanced Mathematics with Python.png" width=200/>
-<img src="image/Data Science.png" width=200/>
-<img src="image/Knowledge Extraction Concept and Technology.png" width=200/>
+<img src="image/Learning Advanced Mathematics with Python.png" alt="使用 Python 学习高等数学（封面）" width=200/>
+<img src="image/Data Science.png" alt="数据科学（Python 实现）（封面）" width=200/>
+<img src="image/Knowledge Extraction Concept and Technology.png" alt="知识抽取：概念与技术（封面）" width=200/>
 </center>
