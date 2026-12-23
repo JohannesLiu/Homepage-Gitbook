@@ -12,7 +12,7 @@
 | [数据科学（Python 实现）](https://johannesliu.gitbook.io/data-science-python-implemented) | Python 语法、NumPy、SciPy、Matplotlib、信号处理和数据分析，附配套代码 |
 | [知识抽取：概念与技术](https://johannesliu.gitbook.io/knowledge-extraction-concept-and-technology) | 从结构化、半结构化和非结构化数据中抽取知识的概念与方法 |
 
-三本书的第一版在 2021 年至 2023 年间发布。第二版由作者与 Claude、Codex 协作编写，始于 2026 年 12 月，目前正在进行。每本书的前言写有详细的版本说明。三本书都用中文写成。
+三本书的第一版在 2021 年至 2023 年间发布。第二版由作者与 Claude、Codex 协作编写，于 2026 年 12 月完成。每本书的前言写有详细的版本说明。三本书都用中文写成。
 
 欢迎阅读，也欢迎提出意见。
 
@@ -26,7 +26,7 @@ This is the GitBook homepage of Johannes Liu. It collects the books he has writt
 | [Data Science: Python Implemented](https://johannesliu.gitbook.io/data-science-python-implemented) | Python syntax, NumPy, SciPy, Matplotlib, signal processing and data analysis, with companion code |
 | [Knowledge Extraction: Concept and Technology](https://johannesliu.gitbook.io/knowledge-extraction-concept-and-technology) | Concepts and methods for extracting knowledge from structured, semi-structured and unstructured data |
 
-The first editions were published between 2021 and 2023. Work on the second editions, written in collaboration with Claude and Codex, began in December 2026 and is in progress. The preface of each book gives its full history. All three books are written in Chinese.
+The first editions were published between 2021 and 2023. The second editions, written in collaboration with Claude and Codex, were completed in December 2026. The preface of each book gives its full history. All three books are written in Chinese.
 
 You are welcome to read them and to send comments.
 
